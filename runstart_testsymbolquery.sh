@@ -1,0 +1,1 @@
+flask tests query_symbol_test 'btcusdt'

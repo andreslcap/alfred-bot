@@ -1,0 +1,1 @@
+flask statistics start_statistics

@@ -1,0 +1,10 @@
+flask
+numpy
+mysql-connector-python
+websocket
+websocket-client
+rel
+requests
+psutil
+pyopenssl
+pika
